@@ -1,13 +1,13 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "description": "OCPP 1.6J, 2.0.1 and 2.1 charge point emulator (kirby-ocpp) and central system (kirby-csms) for testing",
     "homepage": "https://github.com/archhaze24/kirby-ocpp",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.8.0/kirby-ocpp-v0.8.0-x86_64-pc-windows-msvc.zip",
-            "hash": "58bb89e36f9d3089452ee4bf7e0454ae02a85b61eecef24a58a4c6699b4956d9",
-            "extract_dir": "kirby-ocpp-v0.8.0-x86_64-pc-windows-msvc"
+            "url": "https://github.com/archhaze24/kirby-ocpp/releases/download/v0.9.0/kirby-ocpp-v0.9.0-x86_64-pc-windows-msvc.zip",
+            "hash": "f3cdee9df6feac4169936d274121fc72758e1b35f11f61480b6eb572ee0509ac",
+            "extract_dir": "kirby-ocpp-v0.9.0-x86_64-pc-windows-msvc"
         }
     },
     "bin": [
