@@ -1,13 +1,13 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "An album-centric, keyboard-first music player",
     "homepage": "https://github.com/archhaze24/honeyamp",
     "license": "GPL-3.0-or-later",
     "notes": "Experimental on Windows. The search popup opens with Ctrl+Alt+Space; the config file is ~/.config/honeyamp/config.toml. See https://github.com/archhaze24/honeyamp/blob/main/docs/windows.md",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/archhaze24/honeyamp/releases/download/v0.2.0/honeyamp-0.2.0-windows-x86_64.zip",
-            "hash": "e9e24259706b9ff537758ac7b1040593f9b8b1a45b4a333fda1c23304772ffd7"
+            "url": "https://github.com/archhaze24/honeyamp/releases/download/v0.3.0/honeyamp-0.3.0-windows-x86_64.zip",
+            "hash": "bb1a20d0586c4334f07dc6555d2415c2d22e33f038fec8190a083684b214c9bc"
         }
     },
     "bin": "honeyamp.exe",
